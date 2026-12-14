@@ -1,4 +1,4 @@
-![Mujahed Hide App Premium] (IMG_20261214_220124.JPG)
+![Mujahed Hide App Premium](IMG_20261214_220124.JPG)
 Mujahed Hide App Premium
 
 A modern Windows application for managing Desktop shortcuts.
