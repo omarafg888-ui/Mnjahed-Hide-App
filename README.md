@@ -29,3 +29,25 @@ Windows
 Important
 
 This application does not uninstall or delete installed programs. It only manages Desktop shortcuts.
+## Download
+
+[Download Mujahed Hide App Premium v1.0.0](https://github.com/omarafg888 -ui/Mnjahed-Hide-App/releases/latest)
+
+##Installation Guide
+
+1. Download the ZIP file.
+
+2. Extract the ZIP file.
+
+3. Open the application folder.
+
+4. Double-click Mujahed Hide App
+Premium.exe.
+
+5. Enjoy using the application!
+
+## Safety
+
+This application only manages Desktop shortcuts.
+
+It does not uninstall or delete installed applications.
